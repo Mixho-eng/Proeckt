@@ -1,0 +1,119 @@
+
+#BMW {
+    border-radius: 10px;
+    width: 200px;
+}
+
+.BMW {
+    font-size: 50px;
+    color: rgb(0, 0, 0);
+    width: 130px;
+    height: 60px;
+    background-color:rgba(19, 62, 206, 0.192);
+    transform: translate(0,-770px);
+    border: rgb(67, 26, 214) solid 5px;
+    border-radius: 10px;
+}
+body {
+    background-color: rgba(36, 15, 131, 0.226);
+}
+#camry {
+    width: 144px;
+    border-radius: 10px;
+    transform: translate(100px);
+
+}
+.camry{
+    transform: translate(310px,-34px);
+    font-size: 30px;
+    
+    width: 80px;
+    height: -20px;
+    background-color:rgba(37, 239, 253, 0.26);
+    border: rgba(2, 26, 241, 0.507) solid 3px;
+    border-radius: 5px;
+}
+
+#Bmw_1 {
+    transform: translate(0,-850px);
+    font-size: 20px;
+    color: rgba(0, 0, 255, 0.445);
+    border-radius: 20px;
+}
+
+#camry_1 {
+    transform: translate(190px,-880px);
+    font-size: 20px;
+    color:rgba(0, 47, 255, 0.37);
+    border-radius: 20px;
+}
+
+#Mersedes_Cls {
+    width: 200px;
+    transform: translate(500px,-300px);
+    border-radius: 20px;
+
+}
+
+.Mersedes_Cls {
+    transform: translate(520px,-320px);
+    font-size: 20px;
+    width: 130px;
+    height: 24px;
+    background-color: blueviolet;
+    border-radius: 5px;
+    border: black 2px solid;
+}
+#Mersedes_Cls_1 {
+    transform: translate(270px,-890px);
+    border-radius: 20px;
+    color: rgb(40, 38, 158);
+    background-color: rgba(0, 0, 255, 0.199);
+}
+
+#Ram_Trx {
+    width: 290px;
+    transform: translate(750px,-670px);
+    border-radius: 20px;
+} 
+
+#Ram_Trx_1 {
+    height: 20px;
+    transform: translate(372px,-896px);
+    border-radius: 5px ;
+    background-color: rgba(82, 160, 250, 0.562);
+}
+#Ram_Trx_2 {
+    transform: translate(760px,-688px);
+    width: 70px;
+    height: 19px;
+    background-color: rgba(120, 104, 212, 0.719);
+    border: solid 2px;
+    border-radius: 5px;
+}
+#Sum {
+    display: block;
+}
+
+
+#Nissan_GT-R {
+    width: 170px;
+    border-radius:20px;
+    transform: translate(800px,-590px);
+
+}
+
+#Nissan_GT-R_1 {
+    transform: translate(610px,-840px);
+    background-color: rgb(158, 158, 158);
+    color:rgb(65, 65, 45);
+    border: solid rgb(144, 142, 139);
+}
+
+#Nissan_GT-R_2 {
+    transform: translate(1220px,-795px);
+    width: 50px;
+    height: 20px;
+    background-color: rgb(163, 159, 159);
+    border: solid rgb(148, 135, 135);
+}
